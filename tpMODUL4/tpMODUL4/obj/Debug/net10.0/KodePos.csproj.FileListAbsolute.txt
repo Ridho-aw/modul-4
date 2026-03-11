@@ -1,0 +1,15 @@
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\bin\Debug\net10.0\KodePos.exe
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\bin\Debug\net10.0\KodePos.deps.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\bin\Debug\net10.0\KodePos.runtimeconfig.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\bin\Debug\net10.0\KodePos.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\bin\Debug\net10.0\KodePos.pdb
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.AssemblyInfoInputs.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.AssemblyInfo.cs
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.csproj.CoreCompileInputs.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.sourcelink.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\refint\KodePos.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.pdb
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\KodePos.genruntimeconfig.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\tpMODUL4\obj\Debug\net10.0\ref\KodePos.dll

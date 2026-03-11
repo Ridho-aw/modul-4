@@ -1,0 +1,15 @@
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\bin\Debug\net10.0\DoorMachine.exe
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\bin\Debug\net10.0\DoorMachine.deps.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\bin\Debug\net10.0\DoorMachine.runtimeconfig.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\bin\Debug\net10.0\DoorMachine.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\bin\Debug\net10.0\DoorMachine.pdb
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.AssemblyInfoInputs.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.AssemblyInfo.cs
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.csproj.CoreCompileInputs.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.sourcelink.json
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\refint\DoorMachine.dll
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.pdb
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\DoorMachine.genruntimeconfig.cache
+C:\Users\R9480\OneDrive\Documents\KPL\Praktikum Modul 4\tpMODUL4_103082400024\tpMODUL4\DoorMachine\obj\Debug\net10.0\ref\DoorMachine.dll

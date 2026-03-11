@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\tpMODUL4.csproj",
-      "projectName": "tpMODUL4",
-      "projectPath": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\tpMODUL4.csproj",
+      "projectUniqueName": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\KodePos.csproj",
+      "projectName": "KodePos",
+      "projectPath": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\KodePos.csproj",
       "packagesPath": "C:\\Users\\R9480\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\obj\\",
       "projectStyle": "PackageReference",
@@ -52,7 +52,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net10.0": {
@@ -73,7 +73,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

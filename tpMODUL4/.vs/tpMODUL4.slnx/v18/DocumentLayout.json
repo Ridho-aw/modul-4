@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC7630BC-B85A-83F1-E59F-6364FDA1F3CF}|tpMODUL4\\tpMODUL4.csproj|c:\\users\\r9480\\onedrive\\documents\\kpl\\praktikum modul 4\\tpmodul4_103082400024\\tpmodul4\\tpmodul4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC7630BC-B85A-83F1-E59F-6364FDA1F3CF}|tpMODUL4\\tpMODUL4.csproj|solutionrelative:tpmodul4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D6AFC750-7DCA-4451-ACA8-BB310D9D884D}|DoorMachine\\DoorMachine.csproj|c:\\users\\r9480\\onedrive\\documents\\kpl\\praktikum modul 4\\tpmodul4_103082400024\\tpmodul4\\doormachine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6AFC750-7DCA-4451-ACA8-BB310D9D884D}|DoorMachine\\DoorMachine.csproj|solutionrelative:doormachine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C064E1B-7E56-6946-B1CB-9FEE9CF76A20}|tpMODUL4\\KodePos.csproj|c:\\users\\r9480\\onedrive\\documents\\kpl\\praktikum modul 4\\tpmodul4_103082400024\\tpmodul4\\tpmodul4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C064E1B-7E56-6946-B1CB-9FEE9CF76A20}|tpMODUL4\\KodePos.csproj|solutionrelative:tpmodul4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,15 +26,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\Program.cs",
               "RelativeDocumentMoniker": "tpMODUL4\\Program.cs",
               "ToolTip": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\tpMODUL4\\Program.cs",
               "RelativeToolTip": "tpMODUL4\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAwAYAAABZAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAoAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T13:28:05.841Z",
+              "WhenOpened": "2026-03-11T04:06:42.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\DoorMachine\\Program.cs",
+              "RelativeDocumentMoniker": "DoorMachine\\Program.cs",
+              "ToolTip": "C:\\Users\\R9480\\OneDrive\\Documents\\KPL\\Praktikum Modul 4\\tpMODUL4_103082400024\\tpMODUL4\\DoorMachine\\Program.cs",
+              "RelativeToolTip": "DoorMachine\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwBgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:03:55.526Z",
               "EditorCaption": ""
             }
           ]
